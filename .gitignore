@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+
+# Model cache and archives
+backend/model_cache/
+*.zip
+*.bin
+*.safetensors
+
+# Node
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS
+.DS_Store

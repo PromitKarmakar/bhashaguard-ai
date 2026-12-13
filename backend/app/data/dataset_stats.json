@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-12-13T16:58:41.506863+00:00",
+  "source_files": {
+    "dataset": "backend/data/bidwesh_dataset.csv",
+    "regional": "backend/data/regional_texts.csv"
+  },
+  "rows": 3061,
+  "classes": [
+    {
+      "label": "Non-abusive",
+      "value": 0,
+      "count": 1548,
+      "pct": 50.57
+    },
+    {
+      "label": "Abusive",
+      "value": 1,
+      "count": 1513,
+      "pct": 49.43
+    }
+  ],
+  "text_stats": {
+    "mean_chars": 58.68,
+    "median_chars": 45.0,
+    "p95_chars": 153,
+    "max_chars": 306,
+    "mean_words": 10.87
+  },
+  "targets": [
+    {
+      "name": "ind",
+      "count": 520
+    },
+    {
+      "name": "male",
+      "count": 443
+    },
+    {
+      "name": "female",
+      "count": 284
+    },
+    {
+      "name": "group",
+      "count": 240
+    },
+    {
+      "name": "male_female",
+      "count": 20
+    },
+    {
+      "name": "male_group",
+      "count": 3
+    },
+    {
+      "name": "female_group",
+      "count": 3
+    }
+  ],
+  "types": [
+    {
+      "name": "slander",
+      "count": 822
+    },
+    {
+      "name": "callToViolence_slander",
+      "count": 214
+    },
+    {
+      "name": "gender",
+      "count": 186
+    },
+    {
+      "name": "callToViolence",
+      "count": 119
+    },
+    {
+      "name": "religion",
+      "count": 47
+    },
+    {
+      "name": "callToViolence_gender",
+      "count": 36
+    },
+    {
+      "name": "religion_slander",
+      "count": 23
+    },
+    {
+      "name": "callToViolence_religion",
+      "count": 22
+    },
+    {
+      "name": "gender_slander",
+      "count": 21
+    },
+    {
+      "name": "gender_religion",
+      "count": 8
+    },
+    {
+      "name": "callToViolence_religion_slander",
+      "count": 8
+    },
+    {
+      "name": "callToViolence_gender_slander",
+      "count": 4
+    },
+    {
+      "name": "gender_religion_slander",
+      "count": 3
+    }
+  ],
+  "dialects": [
+    {
+      "name": "Standard Bangla",
+      "non_empty": 3061,
+      "missing": 0,
+      "mean_chars": 58.68,
+      "mean_words": 10.87,
+      "identical_to_standard": 3061,
+      "identical_pct": 100.0,
+      "mean_token_overlap": 1.0,
+      "median_token_overlap": 1.0
+    },
+    {
+      "name": "Chittagong",
+      "non_empty": 3060,
+      "missing": 1,
+      "mean_chars": 57.57,
+      "mean_words": 10.34,
+      "identical_to_standard": 30,
+      "identical_pct": 0.98,
+      "mean_token_overlap": 0.1641,
+      "median_token_overlap": 0.125
+    },
+    {
+      "name": "Noakhali",
+      "non_empty": 3061,
+      "missing": 0,
+      "mean_chars": 59.88,
+      "mean_words": 10.75,
+      "identical_to_standard": 55,
+      "identical_pct": 1.8,
+      "mean_token_overlap": 0.3237,
+      "median_token_overlap": 0.2941
+    },
+    {
+      "name": "Barishal",
+      "non_empty": 3061,
+      "missing": 0,
+      "mean_chars": 59.58,
+      "mean_words": 10.55,
+      "identical_to_standard": 65,
+      "identical_pct": 2.12,
+      "mean_token_overlap": 0.3725,
+      "median_token_overlap": 0.3333
+    }
+  ],
+  "samples": {
+    "abusive": [
+      {
+        "text": "। গরুর বাচ্চা কুকুরের বাচ্চা",
+        "label": "Abusive",
+        "label_value": 1,
+        "type": "slander",
+        "target": "ind"
+      },
+      {
+        "text": "আইসিসিকে এই তথ্য দিলো কে?শুওরের বাচ্চা পাপন",
+        "label": "Abusive",
+        "label_value": 1,
+        "type": "slander",
+        "target": "male"
+      },
+      {
+        "text": "আগারওয়াল পিউর বাস্টার্ড এর কিছু হবে না???",
+        "label": "Abusive",
+        "label_value": 1,
+        "type": "slander",
+        "target": "ind"
+      }
+    ],
+    "non_abusive": [
+      {
+        "text": "❤আমার মত কে কে ক্রিকেট ভালোবাসেন?�� তারা লাইক করুন ����",
+        "label": "Non-abusive",
+        "label_value": 0,
+        "type": null,
+        "target": null
+      },
+      {
+        "text": "অখুশি বালো লাগে না",
+        "label": "Non-abusive",
+        "label_value": 0,
+        "type": null,
+        "target": null
+      },
+      {
+        "text": "অনেক দিন পর সরকার ভালো একটা ইনিংস খেললেন",
+        "label": "Non-abusive",
+        "label_value": 0,
+        "type": null,
+        "target": null
+      }
+    ]
+  },
+  "notes": [
+    "All values are computed directly from the two BIDWESH CSV files.",
+    "target and type are populated for abusive rows only.",
+    "Dialect token overlap is the mean Jaccard similarity between whitespace tokens of Standard Bangla and each dialect row."
+  ]
+}

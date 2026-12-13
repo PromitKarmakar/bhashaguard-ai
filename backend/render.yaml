@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: bhashaguard-api
+    runtime: python
+    plan: standard
+    region: singapore
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: HF_REPO_ID
+        sync: false
+      - key: HF_MODEL_FILENAME
+        value: final_abusive_model.zip
+      - key: HF_TOKEN
+        sync: false
+      - key: MODEL_CACHE_DIR
+        value: /var/data/model
+      - key: MODEL_MAX_LENGTH
+        value: "128"
+      - key: MODEL_DTYPE
+        value: float32
+      - key: CORS_ORIGINS
+        sync: false
+      - key: TRANSLATION_PROVIDER
+        value: google
+      # Optional: point LibreTranslate at a self-hosted instance instead of Google.
+      # - key: LIBRETRANSLATE_URL
+      #   sync: false
+      # - key: LIBRETRANSLATE_API_KEY
+      #   sync: false
+    disk:
+      name: bhashaguard-model
+      mountPath: /var/data
+      sizeGB: 5

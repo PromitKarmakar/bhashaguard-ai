@@ -1,0 +1,237 @@
+{
+  "status": "ready",
+  "generated_at": "2026-12-13T18:34:42.074444+00:00",
+  "source": {
+    "comparison_csv": "model_comparison_results.csv",
+    "dialects_csv": "dialect_robustness_results.csv"
+  },
+  "test_set": {
+    "size": null,
+    "split": "70/15/15 stratified by original row",
+    "seed": 42
+  },
+  "models": [
+    {
+      "name": "CNN",
+      "accuracy": 0.832609,
+      "precision": 0.840909,
+      "recall": 0.814978,
+      "f1": 0.82774,
+      "train_seconds": null,
+      "inference_seconds": 1.389968,
+      "confusion_matrix": null,
+      "confusion_matrix_note": "Not included in the CSV export. Run the Colab export cell to compute it."
+    },
+    {
+      "name": "LSTM",
+      "accuracy": 0.819565,
+      "precision": 0.774809,
+      "recall": 0.894273,
+      "f1": 0.830266,
+      "train_seconds": null,
+      "inference_seconds": 0.4201,
+      "confusion_matrix": null,
+      "confusion_matrix_note": "Not included in the CSV export. Run the Colab export cell to compute it."
+    },
+    {
+      "name": "BiLSTM",
+      "accuracy": 0.823913,
+      "precision": 0.804167,
+      "recall": 0.85022,
+      "f1": 0.826552,
+      "train_seconds": null,
+      "inference_seconds": 0.502983,
+      "confusion_matrix": null,
+      "confusion_matrix_note": "Not included in the CSV export. Run the Colab export cell to compute it."
+    },
+    {
+      "name": "GRU",
+      "accuracy": 0.730435,
+      "precision": 0.672241,
+      "recall": 0.885463,
+      "f1": 0.764259,
+      "train_seconds": null,
+      "inference_seconds": 0.679599,
+      "confusion_matrix": null,
+      "confusion_matrix_note": "Not included in the CSV export. Run the Colab export cell to compute it."
+    },
+    {
+      "name": "BanglaBERT",
+      "accuracy": 0.88913,
+      "precision": 0.857724,
+      "recall": 0.929515,
+      "f1": 0.892178,
+      "train_seconds": null,
+      "inference_seconds": 1.096469,
+      "confusion_matrix": null,
+      "confusion_matrix_note": "Not included in the CSV export. Run the Colab export cell to compute it."
+    }
+  ],
+  "dialects": [
+    {
+      "model": "CNN",
+      "dialect": "Standard Bangla",
+      "accuracy": 0.832609,
+      "precision": 0.840909,
+      "recall": 0.814978,
+      "f1": 0.82774
+    },
+    {
+      "model": "LSTM",
+      "dialect": "Standard Bangla",
+      "accuracy": 0.819565,
+      "precision": 0.774809,
+      "recall": 0.894273,
+      "f1": 0.830266
+    },
+    {
+      "model": "BiLSTM",
+      "dialect": "Standard Bangla",
+      "accuracy": 0.823913,
+      "precision": 0.804167,
+      "recall": 0.85022,
+      "f1": 0.826552
+    },
+    {
+      "model": "GRU",
+      "dialect": "Standard Bangla",
+      "accuracy": 0.730435,
+      "precision": 0.672241,
+      "recall": 0.885463,
+      "f1": 0.764259
+    },
+    {
+      "model": "BanglaBERT",
+      "dialect": "Standard Bangla",
+      "accuracy": 0.88913,
+      "precision": 0.857724,
+      "recall": 0.929515,
+      "f1": 0.892178
+    },
+    {
+      "model": "CNN",
+      "dialect": "Chittagong",
+      "accuracy": 0.717391,
+      "precision": 0.743719,
+      "recall": 0.651982,
+      "f1": 0.694836
+    },
+    {
+      "model": "LSTM",
+      "dialect": "Chittagong",
+      "accuracy": 0.678261,
+      "precision": 0.629508,
+      "recall": 0.845815,
+      "f1": 0.721805
+    },
+    {
+      "model": "BiLSTM",
+      "dialect": "Chittagong",
+      "accuracy": 0.684783,
+      "precision": 0.646429,
+      "recall": 0.797357,
+      "f1": 0.714004
+    },
+    {
+      "model": "GRU",
+      "dialect": "Chittagong",
+      "accuracy": 0.573913,
+      "precision": 0.538847,
+      "recall": 0.947137,
+      "f1": 0.686901
+    },
+    {
+      "model": "BanglaBERT",
+      "dialect": "Chittagong",
+      "accuracy": 0.780435,
+      "precision": 0.752,
+      "recall": 0.828194,
+      "f1": 0.78826
+    },
+    {
+      "model": "CNN",
+      "dialect": "Noakhali",
+      "accuracy": 0.797826,
+      "precision": 0.801802,
+      "recall": 0.784141,
+      "f1": 0.792873
+    },
+    {
+      "model": "LSTM",
+      "dialect": "Noakhali",
+      "accuracy": 0.713043,
+      "precision": 0.655738,
+      "recall": 0.881057,
+      "f1": 0.75188
+    },
+    {
+      "model": "BiLSTM",
+      "dialect": "Noakhali",
+      "accuracy": 0.734783,
+      "precision": 0.689531,
+      "recall": 0.84141,
+      "f1": 0.757937
+    },
+    {
+      "model": "GRU",
+      "dialect": "Noakhali",
+      "accuracy": 0.615217,
+      "precision": 0.565789,
+      "recall": 0.947137,
+      "f1": 0.708402
+    },
+    {
+      "model": "BanglaBERT",
+      "dialect": "Noakhali",
+      "accuracy": 0.880435,
+      "precision": 0.855372,
+      "recall": 0.911894,
+      "f1": 0.882729
+    },
+    {
+      "model": "CNN",
+      "dialect": "Barishal",
+      "accuracy": 0.804348,
+      "precision": 0.799127,
+      "recall": 0.806167,
+      "f1": 0.802632
+    },
+    {
+      "model": "LSTM",
+      "dialect": "Barishal",
+      "accuracy": 0.747826,
+      "precision": 0.694737,
+      "recall": 0.872247,
+      "f1": 0.773438
+    },
+    {
+      "model": "BiLSTM",
+      "dialect": "Barishal",
+      "accuracy": 0.771739,
+      "precision": 0.725926,
+      "recall": 0.863436,
+      "f1": 0.788732
+    },
+    {
+      "model": "GRU",
+      "dialect": "Barishal",
+      "accuracy": 0.641304,
+      "precision": 0.586111,
+      "recall": 0.929515,
+      "f1": 0.71891
+    },
+    {
+      "model": "BanglaBERT",
+      "dialect": "Barishal",
+      "accuracy": 0.893478,
+      "precision": 0.883621,
+      "recall": 0.903084,
+      "f1": 0.893246
+    }
+  ],
+  "notes": [
+    "Scores come from the training notebook evaluation on the held-out Standard Bangla test set.",
+    "Dialect rows evaluate the same held-out rows with dialect text; no retraining was performed.",
+    "Confusion matrices are only available when exported from the notebook with saved models."
+  ]
+}
